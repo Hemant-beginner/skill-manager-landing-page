@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Manager - a reference on local AI-agent capability control</title>
+<meta name="description" content="Skill Manager discovers skills, MCP servers and tools across agent products, keeps one managed registry, and explains what each project may use. Reference documentation for version 1.4.0. Nothing is sold here.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="paper-head">
+  <div class="page">
+    <div class="head-row">
+      <a class="wordmark" href="#top" aria-label="Skill Manager, back to top">Skill Manager</a>
+      <nav class="head-nav" aria-label="Page sections">
+        <a href="#situation">The situation</a><a href="#jobs">Four jobs</a><a href="#brain">Project Brain</a><a href="#providers">Providers</a><a href="#changelog">Changelog</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="masthead" id="top" aria-labelledby="masthead-title">
+    <div class="page masthead-grid">
+      <div class="masthead-copy">
+        <p class="overline">Reference / version 1.4.0 / Windows 11</p>
+        <h1 id="masthead-title">Know what your agents can use. <em>And why.</em></h1>
+        <p class="deck">Skill Manager finds skills, MCP servers, tools and instructions across your agent products and projects. It keeps one managed registry and lets you decide, per project, what agents may use.</p>
+        <p class="edition">A local-first desktop control plane. This is documentation, not a storefront.</p>
+        <div class="masthead-links">
+          <a href="#jobs">Read the four jobs</a>
+          <a href="#changelog">See version 1.4.0</a>
+        </div>
+      </div>
+      <figure class="mark">
+        <svg viewBox="0 0 160 180" fill="none" aria-hidden="true">
+          <rect x="22" y="18" width="96" height="116" rx="2" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="38" y="34" width="96" height="116" rx="2" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M54 58h58M54 74h58M54 90h40M54 106h50" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M118 138l22 22M140 138l-22 22" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="129" cy="149" r="17" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+        </svg>
+        <figcaption>Illustrative mark, not a logo or a product image.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chapter" id="situation" aria-labelledby="situation-title">
+    <div class="page">
+      <p class="chapter-no">I</p>
+      <div class="chapter-body">
+        <h2 id="situation-title">Capabilities end up everywhere.</h2>
+        <p>Skills, servers, tools, instructions and workflows live in shared libraries, installed products and projects. It is hard to tell which copy is current, which project may use what, or what changed after an update.</p>
+        <p>A developer running several agent products cannot easily answer three questions: what exists, which version is current, and what changed when a provider was updated.</p>
+        <p class="pull">The answer is one inventory, one registry, and a decision you can read back.</p>
+        <p>That is the job the project's own product brief describes, and this page stays inside that line.</p>
+        <figure class="plate">
+          <img src="assets/library.webp" width="1200" height="713" loading="lazy" decoding="async" alt="Books and shelves in a public library, used as an illustration of a managed collection">
+          <figcaption>Illustration: a curated collection (CC0). Decorative only.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="jobs" aria-labelledby="jobs-title">
+    <div class="page">
+      <p class="chapter-no">II</p>
+      <div class="chapter-body">
+        <h2 id="jobs-title">One tool, four jobs.</h2>
+        <p class="chapter-intro">Each entry maps to a documented capability. Nothing here is a speed or scale promise.</p>
+        <ol class="jobs">
+          <li>
+            <span class="numeral" aria-hidden="true">01</span>
+            <div><h3>Find everything, once</h3><p>Scan the shared library, installed products and projects for skills, MCP servers, tools, instructions and workflows. Scans use budgets and stay inside symlinks.</p><p class="scope">Library / products / projects</p></div>
+          </li>
+          <li>
+            <span class="numeral" aria-hidden="true">02</span>
+            <div><h3>Explainable recommendations</h3><p>Analyze a project, capture a privacy-bounded snapshot, then rank compatible capabilities with a reason you can read and accept or reject per item.</p><p class="scope">Reasons / evidence / your choice</p></div>
+          </li>
+          <li>
+            <span class="numeral" aria-hidden="true">03</span>
+            <div><h3>Preview, apply, verify, roll back</h3><p>Changes to agent products are backed up first. A failed apply leaves a recoverable state, so you are not left guessing.</p><p class="scope">Backups / verification / rollback</p></div>
+          </li>
+          <li>
+            <span class="numeral" aria-hidden="true">04</span>
+            <div><h3>Deny wins, clearly</h3><p>Scoped rules with deny-wins precedence, sessions that expire, and a pause switch that stops autonomy.</p><p class="scope">Scoped rules / expiry / pause</p></div>
+          </li>
+        </ol>
+        <figure class="plate inset">
+          <img src="assets/tools.webp" width="1200" height="800" loading="lazy" decoding="async" alt="An organised toolbox, used as an illustration of capability discovery">
+          <figcaption>Illustration: organised tools (CC0). Decorative only.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="brain" aria-labelledby="brain-title">
+    <div class="page">
+      <p class="chapter-no">III</p>
+      <div class="chapter-body">
+        <h2 id="brain-title">A plan you can read before anything changes.</h2>
+        <p>Project Brain turns a project into a concrete proposal, then lets you decide.</p>
+        <div class="brain-grid">
+          <ol class="steps">
+            <li><b>Register a project.</b> The snapshot is privacy-bounded and stays local.</li>
+            <li><b>Analyze and rank.</b> Compatible capabilities are scored with an explainable record.</li>
+            <li><b>Show the plan.</b> Additions, removals and conflicts are listed before anything is applied.</li>
+            <li><b>Apply with backups.</b> Verify after the change, or roll back if it fails.</li>
+            <li><b>Record it.</b> The result appears in Activity with the reason attached.</li>
+          </ol>
+          <figure class="plan-panel" aria-label="Illustrative reconciliation plan, not a product screenshot">
+            <figcaption class="plan-label">Illustrative plan, not a product screenshot</figcaption>
+            <ol class="plan-lines">
+              <li><span class="op">Add</span> skill: review-pr <span class="note">matches project rules</span></li>
+              <li><span class="op">Keep</span> mcp: context7 <span class="note">already active</span></li>
+              <li><span class="op conflict">Conflict</span> two versions <span class="note">choose one</span></li>
+            </ol>
+            <p class="plan-flow">Backed up &rarr; apply &rarr; verify &rarr; record</p>
+            <dl class="annotations">
+              <div><dt>Before</dt><dd>Every addition and removal is listed for review.</dd></div>
+              <div><dt>During</dt><dd>Changes are backed up, then verified.</dd></div>
+              <div><dt>After</dt><dd>The reason is kept with the result.</dd></div>
+            </dl>
+          </figure>
+        </div>
+        <figure class="plate inset">
+          <img src="assets/notebook.webp" width="1024" height="683" loading="lazy" decoding="async" alt="A person writing in a notebook, used as an illustration of explainable advice">
+          <figcaption>Illustration: written notes (CC0). Decorative only.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="providers" aria-labelledby="providers-title">
+    <div class="page">
+      <p class="chapter-no">IV</p>
+      <div class="chapter-body">
+        <h2 id="providers-title">Nine agent products, one control surface.</h2>
+        <p class="chapter-intro">The provider list is taken from the project documentation. Compatibility is stated exactly as the 1.4.0 notes state it.</p>
+        <ul class="provider-index" aria-label="Supported agent products">
+          <li>Qoder</li><li>OpenCode</li><li>Antigravity</li><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>Windsurf</li><li>Gemini CLI</li><li>Zed</li>
+        </ul>
+        <table class="matrix">
+          <caption class="sr-only">Adapter states documented in version 1.4.0</caption>
+          <thead><tr><th scope="col">Adapter state</th><th scope="col">What it means</th><th scope="col">Status in 1.4.0</th></tr></thead>
+          <tbody>
+            <tr><td>Unavailable</td><td>No live interface found on this machine</td><td>Documented state</td></tr>
+            <tr><td>Detected</td><td>Product is present, not yet verified</td><td>Documented state</td></tr>
+            <tr><td>Compatible</td><td>Interface checked against an adapter manifest</td><td>OpenCode 2.5.1 runtime inventory verified</td></tr>
+            <tr><td>Connected</td><td>Configuration preview passed</td><td>Antigravity 2.39.0 and Qoder previews verified</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Some agent-product versions remain unverified in the compatibility matrix. The product does not promise that provider formats cannot change, which is why apply, verify and rollback are separate steps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="changelog" aria-labelledby="changelog-title">
+    <div class="page">
+      <p class="chapter-no">V</p>
+      <div class="chapter-body">
+        <h2 id="changelog-title">What version 1.4.0 added.</h2>
+        <div class="changelog">
+          <p class="changelog-date">December 2026 <span>Version 1.4.0</span></p>
+          <ol>
+            <li><b>Adapter verification.</b> Per-product manifests, a state machine and a generated compatibility matrix.</li>
+            <li><b>MCP lifecycle control.</b> Passive inventory plus autonomy-gated, approval-bound operations through the provider configuration pipeline with backups.</li>
+            <li><b>Explainable recommendations.</b> Confidence bands and evidence attached to each suggestion.</li>
+            <li><b>Library detail actions.</b> Revision diff, export, make-active and quarantine.</li>
+            <li><b>Autonomy policy matrix.</b> Precedence, expiry and pause or resume.</li>
+          </ol>
+          <p class="install">Platform: Windows 11 x64. Installer: unsigned, verify the SHA-256 checksum before running it.</p>
+        </div>
+        <aside class="notes">
+          <h3>Known limitations</h3>
+          <ul>
+            <li>Installer is unsigned; Authenticode signing is planned.</li>
+            <li>Updater is disabled in this release. Updates use a new installer.</li>
+            <li>Some product versions are unverified.</li>
+          </ul>
+          <p class="local"><b>Local-first.</b> No telemetry, analytics, advertising or cloud sync. No account, cloud service or network connection is required to run. Data lives in %LOCALAPPDATA%\SkillManager. Proprietary and commercial under a EULA. No price is published on this page.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <div class="page">
+    <p class="colophon-name">Skill Manager</p>
+    <p class="colophon-note">A local-first desktop control plane for AI-agent capabilities. This page documents version 1.4.0. It is not a storefront.</p>
+    <p class="colophon-ledger"><b>Documentation, version 1.4.0.</b> No price &middot; no payment &middot; no launch promise &middot; no sign-up &middot; nothing sent or stored. No testimonial, rating, user count, invented performance number, product screenshot or fake interface capture. Illustrations are labelled as such.</p>
+    <details class="credits">
+      <summary>Photo credits and licences</summary>
+      <div class="credit-list">
+        Every photo below is CC0 1.0 (public-domain dedication), sourced through Openverse on 16 December 2026. Attribution is not required but is given here. None is a product screenshot. Compressed to WebP on 16 December 2026. Bundled body font: IBM Plex Sans, SIL Open Font License 1.1 (via Fontsource).<br>
+        library.webp: <a href="https://commons.wikimedia.org/w/index.php?curid=19973223">Berkeley Heights NJ public library books and shelves</a>, Tomwsulcer, CC0 1.0<br>
+        tools.webp: <a href="https://commons.wikimedia.org/w/index.php?curid=71110709">Systainer toolbox</a>, Paul Sladen, CC0 1.0<br>
+        notebook.webp: <a href="https://www.rawpixel.com/image/3283992/free-photo-image-writing-write-pencil">Person writing in a notebook</a>, Rawpixel, CC0 1.0<br>
+        Licence text: <a href="https://creativecommons.org/publicdomain/zero/1.0/">creativecommons.org/publicdomain/zero/1.0</a>
+      </div>
+    </details>
+    <p class="colophon-edition">Reference edition &middot; Windows 11 x64 &middot; v1.4.0 &middot; <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+</body>
+</html>
